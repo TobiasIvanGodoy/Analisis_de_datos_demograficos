@@ -1,0 +1,91 @@
+grupo_edad,Sexo,categorias
+01.De a 0  a 14 anios,desconocido,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+01.De a 0  a 14 anios,desconocido,Afecciones originadas en el periodo perinatal 
+01.De a 0  a 14 anios,desconocido,Accidentes y causas externas
+01.De a 0  a 14 anios,desconocido,Enfermedades del aparato respiratorio
+01.De a 0  a 14 anios,desconocido,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+01.De a 0  a 14 anios,femenino,Afecciones originadas en el periodo perinatal 
+01.De a 0  a 14 anios,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+01.De a 0  a 14 anios,femenino,Accidentes y causas externas
+01.De a 0  a 14 anios,femenino,Enfermedades del aparato respiratorio
+01.De a 0  a 14 anios,femenino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+01.De a 0  a 14 anios,masculino,Afecciones originadas en el periodo perinatal 
+01.De a 0  a 14 anios,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+01.De a 0  a 14 anios,masculino,Accidentes y causas externas
+01.De a 0  a 14 anios,masculino,Enfermedades del aparato respiratorio
+01.De a 0  a 14 anios,masculino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+02.De 15 a 34 anios,desconocido,Accidentes y causas externas
+02.De 15 a 34 anios,desconocido,Enfermedades del aparato circulatorio
+02.De 15 a 34 anios,desconocido,Enfermedades del aparato respiratorio
+02.De 15 a 34 anios,desconocido,Enfermedades infecciosas y parasitarias 
+02.De 15 a 34 anios,desconocido,Tumores 
+02.De 15 a 34 anios,femenino,Accidentes y causas externas
+02.De 15 a 34 anios,femenino,Tumores 
+02.De 15 a 34 anios,femenino,Enfermedades del aparato respiratorio
+02.De 15 a 34 anios,femenino,Enfermedades del aparato circulatorio
+02.De 15 a 34 anios,femenino,Enfermedades infecciosas y parasitarias 
+02.De 15 a 34 anios,masculino,Accidentes y causas externas
+02.De 15 a 34 anios,masculino,Tumores 
+02.De 15 a 34 anios,masculino,Enfermedades del aparato circulatorio
+02.De 15 a 34 anios,masculino,Enfermedades del aparato respiratorio
+02.De 15 a 34 anios,masculino,Enfermedades infecciosas y parasitarias 
+03.De 35 a 54 anios,desconocido,Enfermedades del aparato circulatorio
+03.De 35 a 54 anios,desconocido,Accidentes y causas externas
+03.De 35 a 54 anios,desconocido,Tumores 
+03.De 35 a 54 anios,desconocido,Enfermedades del aparato respiratorio
+03.De 35 a 54 anios,desconocido,COVID-19
+03.De 35 a 54 anios,femenino,Tumores 
+03.De 35 a 54 anios,femenino,Enfermedades del aparato circulatorio
+03.De 35 a 54 anios,femenino,Enfermedades del aparato respiratorio
+03.De 35 a 54 anios,femenino,Accidentes y causas externas
+03.De 35 a 54 anios,femenino,Enfermedades infecciosas y parasitarias 
+03.De 35 a 54 anios,masculino,Enfermedades del aparato circulatorio
+03.De 35 a 54 anios,masculino,Accidentes y causas externas
+03.De 35 a 54 anios,masculino,Tumores 
+03.De 35 a 54 anios,masculino,Enfermedades del aparato respiratorio
+03.De 35 a 54 anios,masculino,Enfermedades del aparato digestivo
+04.De 55 a 74 anios,desconocido,Enfermedades del aparato circulatorio
+04.De 55 a 74 anios,desconocido,Tumores 
+04.De 55 a 74 anios,desconocido,Enfermedades del aparato respiratorio
+04.De 55 a 74 anios,desconocido,COVID-19
+04.De 55 a 74 anios,desconocido,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+04.De 55 a 74 anios,femenino,Tumores 
+04.De 55 a 74 anios,femenino,Enfermedades del aparato circulatorio
+04.De 55 a 74 anios,femenino,Enfermedades del aparato respiratorio
+04.De 55 a 74 anios,femenino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+04.De 55 a 74 anios,femenino,"Enfermedades endocrinas, nutricionales y metabólicas "
+04.De 55 a 74 anios,masculino,Enfermedades del aparato circulatorio
+04.De 55 a 74 anios,masculino,Tumores 
+04.De 55 a 74 anios,masculino,Enfermedades del aparato respiratorio
+04.De 55 a 74 anios,masculino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+04.De 55 a 74 anios,masculino,Enfermedades del aparato digestivo
+05.De 75 anios y mas,desconocido,Enfermedades del aparato circulatorio
+05.De 75 anios y mas,desconocido,Enfermedades del aparato respiratorio
+05.De 75 anios y mas,desconocido,Tumores 
+05.De 75 anios y mas,desconocido,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+05.De 75 anios y mas,desconocido,COVID-19
+05.De 75 anios y mas,femenino,Enfermedades del aparato circulatorio
+05.De 75 anios y mas,femenino,Enfermedades del aparato respiratorio
+05.De 75 anios y mas,femenino,Tumores 
+05.De 75 anios y mas,femenino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+05.De 75 anios y mas,femenino,Enfermedades infecciosas y parasitarias 
+05.De 75 anios y mas,masculino,Enfermedades del aparato circulatorio
+05.De 75 anios y mas,masculino,Enfermedades del aparato respiratorio
+05.De 75 anios y mas,masculino,Tumores 
+05.De 75 anios y mas,masculino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+05.De 75 anios y mas,masculino,Enfermedades del sistema genitourinario 
+06.Sin especificar,desconocido,Enfermedades del aparato circulatorio
+06.Sin especificar,desconocido,Accidentes y causas externas
+06.Sin especificar,desconocido,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+06.Sin especificar,desconocido,Enfermedades del aparato respiratorio
+06.Sin especificar,desconocido,Tumores 
+06.Sin especificar,femenino,Enfermedades del aparato circulatorio
+06.Sin especificar,femenino,Enfermedades del aparato respiratorio
+06.Sin especificar,femenino,Tumores 
+06.Sin especificar,femenino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"
+06.Sin especificar,femenino,Accidentes y causas externas
+06.Sin especificar,masculino,Enfermedades del aparato circulatorio
+06.Sin especificar,masculino,Accidentes y causas externas
+06.Sin especificar,masculino,Enfermedades del aparato respiratorio
+06.Sin especificar,masculino,Tumores 
+06.Sin especificar,masculino,"Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte"

@@ -1,0 +1,91 @@
+grupo_edad,Sexo,categorias
+01.De 0 a 14 anios,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+01.De 0 a 14 anios,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+01.De 0 a 14 anios,desconocido,"Enfermedades endocrinas, nutricionales y metabólicas "
+01.De 0 a 14 anios,desconocido,COVID-19
+01.De 0 a 14 anios,desconocido,Enfermedades del aparato digestivo
+01.De 0 a 14 anios,femenino,Trastornos mentales
+01.De 0 a 14 anios,femenino,"Embarazo, parto y puerperio "
+01.De 0 a 14 anios,femenino,Enfermedades de la piel y del tejido subcutáneo 
+01.De 0 a 14 anios,femenino,COVID-19
+01.De 0 a 14 anios,femenino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+01.De 0 a 14 anios,masculino,Trastornos mentales
+01.De 0 a 14 anios,masculino,Enfermedades de la piel y del tejido subcutáneo 
+01.De 0 a 14 anios,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+01.De 0 a 14 anios,masculino,COVID-19
+01.De 0 a 14 anios,masculino,Enfermedades del sistema genitourinario 
+02.De 15 a 34 anios,desconocido,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+02.De 15 a 34 anios,desconocido,Enfermedades de la piel y del tejido subcutáneo 
+02.De 15 a 34 anios,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+02.De 15 a 34 anios,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+02.De 15 a 34 anios,desconocido,Enfermedades del sistema genitourinario 
+02.De 15 a 34 anios,femenino,Trastornos mentales
+02.De 15 a 34 anios,femenino,Enfermedades de la piel y del tejido subcutáneo 
+02.De 15 a 34 anios,femenino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+02.De 15 a 34 anios,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+02.De 15 a 34 anios,femenino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+02.De 15 a 34 anios,masculino,Enfermedades de la piel y del tejido subcutáneo 
+02.De 15 a 34 anios,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+02.De 15 a 34 anios,masculino,Trastornos mentales
+02.De 15 a 34 anios,masculino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+02.De 15 a 34 anios,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+03.De 35 a 54 anios,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+03.De 35 a 54 anios,desconocido,Trastornos mentales
+03.De 35 a 54 anios,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+03.De 35 a 54 anios,desconocido,Enfermedades de la piel y del tejido subcutáneo 
+03.De 35 a 54 anios,desconocido,Enfermedades del sistema nervioso y de los órganos de los sentidos  
+03.De 35 a 54 anios,femenino,Trastornos mentales
+03.De 35 a 54 anios,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+03.De 35 a 54 anios,femenino,Enfermedades de la piel y del tejido subcutáneo 
+03.De 35 a 54 anios,femenino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+03.De 35 a 54 anios,femenino,"Embarazo, parto y puerperio "
+03.De 35 a 54 anios,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+03.De 35 a 54 anios,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+03.De 35 a 54 anios,masculino,Enfermedades de la piel y del tejido subcutáneo 
+03.De 35 a 54 anios,masculino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+03.De 35 a 54 anios,masculino,Trastornos mentales
+04.De 55 a 74 anios,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+04.De 55 a 74 anios,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+04.De 55 a 74 anios,desconocido,Trastornos mentales
+04.De 55 a 74 anios,desconocido,Enfermedades del sistema nervioso y de los órganos de los sentidos  
+04.De 55 a 74 anios,desconocido,Enfermedades de la piel y del tejido subcutáneo 
+04.De 55 a 74 anios,femenino,"Embarazo, parto y puerperio "
+04.De 55 a 74 anios,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+04.De 55 a 74 anios,femenino,Trastornos mentales
+04.De 55 a 74 anios,femenino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+04.De 55 a 74 anios,femenino,Enfermedades de la piel y del tejido subcutáneo 
+04.De 55 a 74 anios,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+04.De 55 a 74 anios,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+04.De 55 a 74 anios,masculino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+04.De 55 a 74 anios,masculino,Enfermedades de la piel y del tejido subcutáneo 
+04.De 55 a 74 anios,masculino,Trastornos mentales
+05.De 75 anios y mas,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+05.De 75 anios y mas,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+05.De 75 anios y mas,desconocido,Enfermedades del sistema nervioso y de los órganos de los sentidos  
+05.De 75 anios y mas,desconocido,Trastornos mentales
+05.De 75 anios y mas,desconocido,Enfermedades de la piel y del tejido subcutáneo 
+05.De 75 anios y mas,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+05.De 75 anios y mas,femenino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+05.De 75 anios y mas,femenino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+05.De 75 anios y mas,femenino,Enfermedades de la piel y del tejido subcutáneo 
+05.De 75 anios y mas,femenino,Trastornos mentales
+05.De 75 anios y mas,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+05.De 75 anios y mas,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+05.De 75 anios y mas,masculino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+05.De 75 anios y mas,masculino,Enfermedades de la piel y del tejido subcutáneo 
+05.De 75 anios y mas,masculino,Trastornos mentales
+06.Sin especificar,desconocido,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+06.Sin especificar,desconocido,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+06.Sin especificar,desconocido,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+06.Sin especificar,desconocido,Enfermedades de la piel y del tejido subcutáneo 
+06.Sin especificar,desconocido,Enfermedades del sistema nervioso y de los órganos de los sentidos  
+06.Sin especificar,femenino,"Embarazo, parto y puerperio "
+06.Sin especificar,femenino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+06.Sin especificar,femenino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+06.Sin especificar,femenino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+06.Sin especificar,femenino,Trastornos mentales
+06.Sin especificar,masculino,Enfermedades del sistema osteomuscular y del tejido conjuntivo
+06.Sin especificar,masculino,"Malformaciones congénitas, deformidades y anomalías cromosómicas "
+06.Sin especificar,masculino,"Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan al mecanismo de la inmunidad "
+06.Sin especificar,masculino,Enfermedades de la piel y del tejido subcutáneo 
+06.Sin especificar,masculino,Trastornos mentales

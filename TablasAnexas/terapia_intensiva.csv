@@ -1,0 +1,50 @@
+jurisdiccion,origen_financiamiento,cantidad
+BUENOS AIRES,Estatal,290.0
+BUENOS AIRES,Mixta,2.0
+BUENOS AIRES,Privado,607.0
+CABA,Estatal,70.0
+CABA,Privado,140.0
+CATAMARCA,Estatal,158.0
+CATAMARCA,Privado,383.0
+CHACO,Estatal,169.0
+CHACO,Privado,412.0
+CHUBUT,Estatal,157.0
+CHUBUT,Privado,375.0
+CORRIENTES,Estatal,178.0
+CORRIENTES,Privado,440.0
+CÓRDOBA,Estatal,180.0
+CÓRDOBA,Privado,443.0
+ENTRE RÍOS,Estatal,125.0
+ENTRE RÍOS,Privado,320.0
+FORMOSA,Estatal,122.0
+FORMOSA,Privado,272.0
+JUJUY,Estatal,156.0
+JUJUY,Privado,373.0
+LA PAMPA,Estatal,175.0
+LA PAMPA,Privado,433.0
+LA RIOJA,Estatal,164.0
+LA RIOJA,Privado,397.0
+MENDOZA,Estatal,164.0
+MENDOZA,Privado,397.0
+MISIONES,Estatal,161.0
+MISIONES,Privado,391.0
+NEUQUEN,Estatal,158.0
+NEUQUEN,Privado,383.0
+RÍO NEGRO,Estatal,149.0
+RÍO NEGRO,Privado,353.0
+SALTA,Estatal,176.0
+SALTA,Privado,439.0
+SAN JUAN,Estatal,165.0
+SAN JUAN,Privado,401.0
+SAN LUIS,Estatal,122.0
+SAN LUIS,Privado,272.0
+SANTA CRUZ,Estatal,105.0
+SANTA CRUZ,Privado,236.0
+SANTA FE,Estatal,165.0
+SANTA FE,Privado,401.0
+SANTIAGO DEL ESTERO,Estatal,180.0
+SANTIAGO DEL ESTERO,Privado,444.0
+TIERRA DEL FUEGO,Estatal,39.0
+TIERRA DEL FUEGO,Privado,69.0
+TUCUMÁN,Estatal,161.0
+TUCUMÁN,Privado,391.0
